@@ -1,0 +1,20 @@
+{
+  "name": "pack-plugin",
+  "interface": {
+    "displayName": "Pack Plugin"
+  },
+  "plugins": [
+    {
+      "name": "standalone-bundler",
+      "source": {
+        "source": "local",
+        "path": "./plugins/standalone-bundler"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

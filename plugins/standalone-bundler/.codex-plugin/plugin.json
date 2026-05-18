@@ -1,0 +1,35 @@
+{
+  "name": "standalone-bundler",
+  "version": "0.1.0",
+  "description": "Plan and build focused AI context bundles without depending on any project-local CLI.",
+  "author": {
+    "name": "John Lindquist"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "bundling",
+    "context",
+    "files",
+    "standalone"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Standalone Bundler",
+    "shortDescription": "Build focused AI context bundles without a project CLI.",
+    "longDescription": "Provides a self-contained bundling skill and Python helper for planning, previewing, and generating reproducible file bundles with relevance, coverage, token, redundancy, safety, path-validity, and fallback checks.",
+    "developerName": "John Lindquist",
+    "category": "Productivity",
+    "capabilities": [
+      "Bundling",
+      "Planning",
+      "Local Files"
+    ],
+    "brandColor": "#2563EB",
+    "defaultPrompt": [
+      "Plan a focused bundle for this bug.",
+      "Preview a standalone context bundle.",
+      "Bundle the relevant files for review."
+    ]
+  }
+}
